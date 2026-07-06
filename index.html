@@ -116,6 +116,10 @@ section{padding:96px 0}
 .section-head{margin-bottom:48px}
 .eyebrow{font-family:var(--mono);font-size:.78rem;color:var(--accent);letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
 h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:700;letter-spacing:-.01em}
+/* swapped hierarchy: eyebrow is the big title, h2 the smaller line under it */
+.section-head .eyebrow,.contact-box .eyebrow{font-size:clamp(1.5rem,3.2vw,2.2rem);letter-spacing:.04em;font-weight:600;margin-bottom:2px;line-height:1.2}
+.section-head h2,.contact-box h2{font-size:1.08rem;font-weight:600;letter-spacing:0;color:var(--text)}
+.section-head p{margin-top:8px}
 .section-head p{color:var(--muted);margin-top:12px;max-width:58ch}
 
 /* projects */
@@ -199,9 +203,9 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
 .section-head.in .eyebrow{opacity:1;transform:none}
 .section-head.in h2{clip-path:inset(0 0 -8% 0);transform:none}
 .section-head.in p{opacity:1}
-/* QA signature: a check stamps in next to the heading once revealed */
-.section-head h2::after{content:"✓";color:var(--accent);font-family:var(--mono);font-size:.55em;margin-left:14px;display:inline-block;opacity:0;transform:scale(2.2) rotate(-14deg);transition:opacity .3s ease .75s,transform .3s cubic-bezier(.34,1.56,.64,1) .75s;vertical-align:.15em}
-.section-head.in h2::after{opacity:1;transform:scale(1) rotate(0)}
+/* QA signature: a check stamps in next to the big title once revealed */
+.section-head .eyebrow::after{content:"✓";color:var(--accent);font-family:var(--mono);font-size:.55em;margin-left:14px;display:inline-block;opacity:0;transform:scale(2.2) rotate(-14deg);transition:opacity .3s ease .75s,transform .3s cubic-bezier(.34,1.56,.64,1) .75s;vertical-align:.15em}
+.section-head.in .eyebrow::after{opacity:1;transform:scale(1) rotate(0)}
 
 /* timeline: dot pops, bullets cascade */
 .tl-item::before{transform:scale(0);transition:transform .4s cubic-bezier(.34,1.56,.64,1) .2s}
@@ -217,7 +221,7 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
   .reveal,.reveal-left,.reveal-scale,.section-head .eyebrow,.section-head p,
   .tl-item li,.skill-group .chip{opacity:1;transform:none;transition:none}
   .section-head h2{clip-path:none;transform:none;transition:none}
-  .section-head h2::after{opacity:1;transform:none;transition:none}
+  .section-head .eyebrow::after{opacity:1;transform:none;transition:none}
   .tl-item::before{transform:scale(1);transition:none}
   .cursor,.badge::before{animation:none}
   html{scroll-behavior:auto}
