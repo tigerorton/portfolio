@@ -72,6 +72,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(11,15,20,.82)
 .nav-links{display:flex;gap:26px;align-items:center;font-size:.92rem}
 .nav-links a{color:var(--muted);transition:color .2s}
 .nav-links a:hover{color:var(--text)}
+.nav-links a.btn-accent,.nav-links a.btn-accent:hover{color:#06110c;font-weight:600}
 .btn{display:inline-block;padding:10px 20px;border-radius:10px;font-weight:600;font-size:.92rem;transition:transform .15s,box-shadow .15s;cursor:pointer}
 .btn-accent{background:var(--accent);color:#06110c}
 .btn-accent:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(61,220,151,.25)}
@@ -330,7 +331,6 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
       <button class="filter active" data-f="all">All</button>
       <button class="filter" data-f="ai">AI Automation</button>
       <button class="filter" data-f="framework">Test Framework</button>
-      <button class="filter" data-f="api">API Testing</button>
     </div>
     <div class="projects">
 
@@ -344,20 +344,20 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
           <div class="metric"><b>Faster</b><span>Scenario Creation</span></div>
           <div class="metric"><b>Higher</b><span>Test Coverage</span></div>
         </div>
-        <div class="chips"><span class="chip">Claude</span><span class="chip">Java</span><span class="chip">Jira API</span><span class="chip">Bitbucket API</span></div>
+        <div class="chips"><span class="chip">Claude</span><span class="chip">Python</span><span class="chip">Jira API</span><span class="chip">Bitbucket API</span></div>
       </article>
 
       <article class="card reveal" data-cat="ai">
         <span class="tag">AI Automation</span>
-        <h3>Automation PR Generator</h3>
-        <p>Python agent that takes a Jira ticket ID, generates runnable test code (REST Assured, Selenium/Playwright, or Appium), runs it locally with AI-powered fix attempts, and opens a Bitbucket PR.</p>
+        <h3>E2E Automation PR Generator</h3>
+        <p>Python agent that takes an ADO (Azure DevOps) work item ID, generates runnable E2E automation code (REST Assured, Selenium/Playwright, or Appium), runs it locally with AI-powered fix attempts, and raises the automation PR.</p>
         <div class="metrics">
-          <div class="metric"><b>Ticket → PR</b><span>Fully Automated</span></div>
+          <div class="metric"><b>ADO ID → PR</b><span>Fully Automated</span></div>
           <div class="metric"><b>3 Stacks</b><span>API / Web / Mobile</span></div>
           <div class="metric"><b>Self-Healing</b><span>AI Fix Attempts</span></div>
           <div class="metric"><b>End-to-End</b><span>Run + Verify + PR</span></div>
         </div>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Claude</span><span class="chip">REST Assured</span><span class="chip">Playwright</span><span class="chip">Bitbucket</span></div>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Claude</span><span class="chip">Azure DevOps</span><span class="chip">REST Assured</span><span class="chip">Playwright</span></div>
       </article>
 
       <article class="card reveal" data-cat="framework">
@@ -373,21 +373,8 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
         <div class="chips"><span class="chip">Java</span><span class="chip">Selenium</span><span class="chip">TestNG</span><span class="chip">Maven</span><span class="chip">Jenkins</span></div>
       </article>
 
-      <article class="card reveal" data-cat="framework api">
-        <span class="tag">Test Framework · API</span>
-        <h3>PHP → Node.js Migration Regression Suite</h3>
-        <p>Led end-to-end QA for a full backend migration — complete API and UI regression coverage delivering a zero-defect production release on a tight timeline.</p>
-        <div class="metrics">
-          <div class="metric"><b>Zero-Defect</b><span>Prod Release</span></div>
-          <div class="metric"><b>Full</b><span>API + UI Regression</span></div>
-          <div class="metric"><b>E2E</b><span>Migration Coverage</span></div>
-          <div class="metric"><b>On Time</b><span>Tight Deadline</span></div>
-        </div>
-        <div class="chips"><span class="chip">REST Assured</span><span class="chip">Selenium</span><span class="chip">Postman</span><span class="chip">SQL</span></div>
-      </article>
-
-      <article class="card reveal" data-cat="api framework">
-        <span class="tag">API Testing</span>
+      <article class="card reveal" data-cat="framework">
+        <span class="tag">Test Framework</span>
         <h3>First Mile Automation Suite — Delhivery</h3>
         <p>Built and maintained 350+ API and UI automation test cases for the First Mile logistics platform, wired into Jenkins for continuous regression execution.</p>
         <div class="metrics">
@@ -397,19 +384,6 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
           <div class="metric"><b>CI/CD</b><span>Jenkins Pipelines</span></div>
         </div>
         <div class="chips"><span class="chip">Java</span><span class="chip">Selenium</span><span class="chip">REST Assured</span><span class="chip">Jenkins</span><span class="chip">Kafka</span></div>
-      </article>
-
-      <article class="card reveal" data-cat="api">
-        <span class="tag">API Testing</span>
-        <h3>REST API Automation Suite</h3>
-        <p>Automated 400+ API test cases with end-to-end scenarios validating payloads, status codes, and schemas — with a continuously maintained regression suite.</p>
-        <div class="metrics">
-          <div class="metric"><b>400+</b><span>API Test Cases</span></div>
-          <div class="metric"><b>20%</b><span>Manual Effort Cut</span></div>
-          <div class="metric"><b>Schema</b><span>Validation Coverage</span></div>
-          <div class="metric"><b>Stable</b><span>Regression Suite</span></div>
-        </div>
-        <div class="chips"><span class="chip">REST Assured</span><span class="chip">Java</span><span class="chip">Postman</span><span class="chip">TestNG</span></div>
       </article>
 
     </div>
@@ -425,9 +399,8 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
       <p>Languages, frameworks, and platforms I use to build test infrastructure.</p>
     </div>
     <div class="skills-grid">
-      <div class="skill-group reveal"><h3>Languages</h3><div class="chips"><span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span></div></div>
-      <div class="skill-group reveal"><h3>Automation</h3><div class="chips"><span class="chip">Selenium</span><span class="chip">TestNG</span><span class="chip">Maven</span><span class="chip">Page Object Model</span><span class="chip">Framework Design</span></div></div>
-      <div class="skill-group reveal"><h3>API Testing</h3><div class="chips"><span class="chip">REST Assured</span><span class="chip">Postman</span><span class="chip">Schema Validation</span><span class="chip">Integration Testing</span></div></div>
+      <div class="skill-group reveal"><h3>Automation</h3><div class="chips"><span class="chip">Java</span><span class="chip">REST Assured</span><span class="chip">Selenium</span><span class="chip">TestNG</span><span class="chip">Maven</span><span class="chip">Page Object Model</span><span class="chip">Framework Design</span></div></div>
+      <div class="skill-group reveal"><h3>API Testing</h3><div class="chips"><span class="chip">Postman</span><span class="chip">Schema Validation</span><span class="chip">Integration Testing</span></div></div>
       <div class="skill-group reveal"><h3>Performance</h3><div class="chips"><span class="chip">JMeter</span><span class="chip">Load Testing</span><span class="chip">Bottleneck Analysis</span></div></div>
       <div class="skill-group reveal"><h3>CI/CD &amp; Version Control</h3><div class="chips"><span class="chip">Jenkins</span><span class="chip">Devtron</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Bitbucket</span></div></div>
       <div class="skill-group reveal"><h3>Technologies</h3><div class="chips"><span class="chip">Kafka</span><span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Jira</span><span class="chip">SQL Workbench</span></div></div>
